@@ -13,7 +13,7 @@ Cada persona contiene:
 - Fecha de nacimiento  
 - URL de la fotografía  
 
-El ejercicio busca demostrar conocimientos de arquitectura limpia, consumo de servicios externos y uso eficiente de las herramientas del ecosistema Spring.
+Para el uso con el front-end usar el siguiente link : http://localhost:8080/index.html
 
 ---
 
