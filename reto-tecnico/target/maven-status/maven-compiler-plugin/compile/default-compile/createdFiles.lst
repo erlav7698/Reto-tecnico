@@ -1,0 +1,11 @@
+com\nttdata\retotecnico\model\RandomUserResponse$Name.class
+com\nttdata\retotecnico\service\RandomUserApiClient.class
+com\nttdata\retotecnico\model\Persona.class
+com\nttdata\retotecnico\model\RandomUserResponse$Picture.class
+com\nttdata\retotecnico\model\RandomUserResponse.class
+com\nttdata\retotecnico\service\PersonaService.class
+com\nttdata\retotecnico\controller\PersonaController.class
+com\nttdata\retotecnico\model\RandomUserResponse$Dob.class
+com\nttdata\retotecnico\RetoTecnicoApplication.class
+com\nttdata\retotecnico\model\RandomUserResponse$Result.class
+com\nttdata\retotecnico\model\RandomUserResponse$Location.class
